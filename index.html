@@ -27,7 +27,32 @@ a{color:#0b63ce;text-decoration:none}
 ul{padding-left:18px;line-height:2}
 .version{background:#f8fafc;border-left:4px solid #0b63ce;padding:14px 18px;border-radius:8px}
 footer{text-align:center;color:#777;margin:40px 0 10px}
-@media(max-width:800px){.grid2,.grid3{grid-template-columns:1fr}h1{font-size:38px}}
+
+.tool-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+margin-top:16px;
+}
+
+.tool-grid a{
+display:block;
+padding:12px 14px;
+border:1px solid #e5e7eb;
+border-radius:10px;
+background:#fafafa;
+color:#0b63ce;
+text-decoration:none;
+font-weight:500;
+transition:.2s;
+}
+
+.tool-grid a:hover{
+background:#f0f7ff;
+border-color:#0b63ce;
+}
+
+@media(max-width:800px){.grid2,.grid3,.tool-grid{grid-template-columns:1fr}h1{font-size:38px}}
 </style>
 </head>
 <body>
@@ -84,13 +109,17 @@ hub for engineering knowledge, projects, and open-source work.
 
 <div class="card">
 <h2>🛠 Tools</h2>
-<ul>
-<li><a href="/tools/stock/fee/fee.html">Stock Fee Calculator</a></li>
-<li><a href="/tools/image/resize.html">Image Resizer</a></li>
-<li><a href="/tools/video/convert/convert.html">Video Convert</a></li>
-<li><a href="/tools/video/extract-frame.html">Extract Frame</a></li>
-<li><a href="/tools/speech/speech.html">Speech Player</a></li>
-</ul>
+
+<div class="tool-grid">
+<a href="/tools/stock/fee.html">💰 Stock Fee</a>
+<a href="/tools/image/resize.html">🖼 Image Resizer</a>
+
+<a href="/tools/video/convert/convert.html">🎞 Video Convert</a>
+<a href="/tools/video/extract-frame.html">📷 Extract Frame</a>
+
+<a href="/tools/speech/subtitle.html">🎤 Subtitle Player</a>
+<a href="/tools/speech/rehearse.html">🗣 Rehearse</a>
+</div>
 </div>
 
 </div>
