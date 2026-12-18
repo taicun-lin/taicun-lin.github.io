@@ -11,7 +11,10 @@ I'm an Edge AI application engineer working on computer vision and industrial ap
 - **Learning** — English practice sites I built, including a TOEIC practice site.
 - **Tools** — Browser-based utilities for stock fee calculations, image resizing, video conversion, and subtitle playback.
 
-I'm currently planning a **Case Studies** section with slides about engineering projects and events.
+## TBD
+
+- [ ] **Case Studies** — Presentation slides covering engineering projects, technical solutions, and industry events.
+- [ ] **Stock Screener** — An automated stock screening system using historical market data, quantitative analysis, and backtesting, with AI-assisted news and financial report analysis.
 
 ## Built with GitHub Pages
 
