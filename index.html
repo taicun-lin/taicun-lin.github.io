@@ -17,6 +17,9 @@ h1{font-size:48px;margin:18px 0 8px}
 .btns a:first-child{background:#0b63ce;color:#fff;border-color:#0b63ce}
 .section{margin-top:30px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid3 .card{display:flex;flex-direction:column;line-height:1.5}
+.grid3 .card p{min-height:4.5em;margin:0 0 1.5em}
+.grid3 .card-action{margin-top:auto}
 .grid2{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}
 .card{background:#fff;border-radius:18px;padding:24px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
 h2{margin-top:0}
@@ -52,7 +55,21 @@ background:#f0f7ff;
 border-color:#0b63ce;
 }
 
-@media(max-width:800px){.grid2,.grid3,.tool-grid{grid-template-columns:1fr}h1{font-size:38px}}
+.tool-grid a.more-tools{
+background:#f3efff;
+border-color:#ddd2f5;
+color:#533b83;
+font-weight:600;
+}
+
+.tool-grid a.more-tools:hover,
+.tool-grid a.more-tools:focus-visible{
+background:#eae2fb;
+border-color:#9b82c6;
+}
+
+@media(max-width:900px){.grid3{grid-template-columns:1fr}}
+@media(max-width:800px){.grid2,.tool-grid{grid-template-columns:1fr}h1{font-size:38px}}
 </style>
 </head>
 <body>
@@ -78,21 +95,21 @@ hub for engineering knowledge, projects, and open-source work.
 
 <div class="section grid3">
 <div class="card">
-<h2>📝 Technical Notes</h2>
-<p>Engineering notes, deployment experience, troubleshooting, and practical tips.</p>
-<small><b>Coming Soon</b></small>
+<h2>📚 Learning</h2>
+<p>English practice with self-built static websites.</p>
+<div class="card-action"><a href="https://taicun-lin.github.io/learning/">Explore Learning →</a></div>
 </div>
 
 <div class="card">
 <h2>🚀 Projects</h2>
 <p>Industrial AI, Edge AI demos, AIoT solutions, and selected open-source work.</p>
-<small><b>Coming Soon</b></small>
+<div class="card-action"><a href="https://taicun-lin.github.io/blog/">View Projects →</a></div>
 </div>
 
 <div class="card">
-<h2>📊 Benchmarks</h2>
-<p>Performance comparisons across CPU, GPU, NPU, VLM, and AI accelerators.</p>
-<small><b>Coming Soon</b></small>
+<h2>📊 Case Studies</h2>
+<p>Slides showcasing engineering projects and events.</p>
+<div class="card-action"><small><b>Coming Soon</b></small></div>
 </div>
 </div>
 
@@ -118,7 +135,7 @@ hub for engineering knowledge, projects, and open-source work.
 <a href="/tools/video/extract-frame.html">📷 Extract Frame</a>
 
 <a href="/tools/speech/subtitle.html">🎤 Subtitle Player</a>
-<a href="/tools/speech/rehearse.html">🗣 Rehearse</a>
+<a class="more-tools" href="https://taicun-lin.github.io/tools/">More →</a>
 </div>
 </div>
 
@@ -130,7 +147,7 @@ hub for engineering knowledge, projects, and open-source work.
 <p>
 Instead of serving as a traditional personal blog, this website is designed as a
 long-term technical knowledge base. My goal is to consolidate engineering
-experience, reusable tools, benchmark results, and project documentation into
+experience, reusable tools, conference slides, and project documentation into
 one place.
 </p>
 
@@ -139,9 +156,8 @@ one place.
 <ul>
 <li>✅ Resume (Online & PDF)</li>
 <li>✅ Browser-based Tools</li>
-<li>🟡 Technical Notes</li>
-<li>🟡 Open Source Projects</li>
-<li>🟡 Benchmarks & Evaluation</li>
+<li>✅ Learning</li>
+<li>✅ Projects</li>
 <li>🟡 Conference Slides & Case Studies</li>
 </ul>
 </div>
