@@ -1,28 +1,18 @@
-# Taicun Lin Developer Portal
+# Taicun Lin's Personal Website
 
-歡迎來到我的個人主頁空間！這個專案是我的 GitHub Pages 頂層入口網域。
+**[Visit my homepage](https://taicun-lin.github.io/)**
 
-👉 **訪問主頁**：[https://taicun-lin.github.io/](https://taicun-lin.github.io/)
+I'm an Edge AI application engineer working on computer vision and industrial applications. I built this site to share my engineering work and collect the web tools and learning resources I build for everyday use.
 
----
+## What's on the site
 
-## 📌 目前狀態 (Current Status)
+- **Resume** — My professional background and project experience, available in English and Traditional Chinese.
+- **Projects** — Selected work in industrial AI, edge computing, and automation.
+- **Learning** — English practice sites I built, including a TOEIC practice site.
+- **Tools** — Browser-based utilities for stock fee calculations, image resizing, video conversion, and subtitle playback.
 
-- 🛠️ **TBD / Under Construction**
-- 網頁目前正在籌備與規劃中，暫時放置維護畫面。
+I'm currently planning a **Case Studies** section with slides about engineering projects and events.
 
----
+## Built with GitHub Pages
 
-## 🚀 未來規劃 (Future Work)
-
-此處未來將作為個人作品集、技術筆記與各類輕量化工具的導覽總管中心：
-- 📂 **作品與履歷**：個人技術背景與專案經驗展示。
-- 🔧 **個人工具箱導流**：連結至獨立專案（如 [Personal Tools](https://taicun-lin.github.io/tools/)），包含買股資金計算器、圖片縮放工具等。
-
----
-
-## 💻 技術備忘 (Notes)
-
-- **前端技術**：Pure HTML5 / CSS3 / JavaScript
-- **環境託管**：Hosted natively with GitHub Pages
-- **專案特性**：無後端依賴、免安裝，完全於瀏覽器端安全執行。
+The homepage is built with HTML and CSS and hosted as a static site on GitHub Pages. This repository contains the source for the homepage.
