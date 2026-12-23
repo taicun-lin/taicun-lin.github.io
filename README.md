@@ -14,7 +14,9 @@ I'm an Edge AI application engineer working on computer vision and industrial ap
 ## TBD
 
 - [ ] **Case Studies** — Presentation slides covering engineering projects, technical solutions, and industry events.
-- [ ] **Stock Screener** — An automated stock screening system using historical market data, quantitative analysis, and backtesting, with AI-assisted news and financial report analysis.
+- [ ] **Stock Screener** — An automated stock screening system using historical market data, quantitative analysis, and backtesting, with AI-assisted news and financial report analysis. Use local SQLite for large-scale market data and Google Sheets for watchlists and selected historical data.
+- [ ] **Personal Asset Manager** — A unified transaction ledger for bank and brokerage records, with semi-automated PDF, CSV, and Excel imports, multi-currency valuation, and historical asset growth and investment performance tracking. Use private Google Sheets for transaction data.
+- [ ] **Private Notes** — A personal knowledge management system for technical notes, interview records, and personal work experience, using private GitHub repositories and Issues with authenticated access.
 
 ## Built with GitHub Pages
 
