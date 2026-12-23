@@ -18,6 +18,8 @@ I'm an Edge AI application engineer working on computer vision and industrial ap
 - [ ] **Personal Asset Manager** — A unified transaction ledger for bank and brokerage records, with semi-automated PDF, CSV, and Excel imports, multi-currency valuation, and historical asset growth and investment performance tracking. Use private Google Sheets for transaction data.
 - [ ] **Private Notes** — A personal knowledge management system for technical notes, interview records, and personal work experience, using private GitHub repositories and Issues with authenticated access.
 
+- [ ] **Work & Project Archive** — An AI-assisted system for reconstructing and organizing historical work and project records from scattered development folders, source code, documents, presentations, and existing notes. Build a unified master project list and standardized project reviews for searchable work history, career timelines, and technical experience tracking, with human verification of inferred details. The system can operate locally and does not require GitHub Pages.
+
 ## Built with GitHub Pages
 
 The homepage is built with HTML and CSS and hosted as a static site on GitHub Pages. This repository contains the source for the homepage.
